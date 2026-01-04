@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Sederhana</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #667eea;
+            text-align: center;
+        }
+        p {
+            line-height: 1.6;
+            color: #333;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            display: block;
+            margin: 20px auto;
+        }
+        button:hover {
+            background: #764ba2;
+        }
+        #pesan {
+            text-align: center;
+            color: #667eea;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Selamat Datang di Website Kelompok 6! 👋</h1>
+        <p>Ini adalah contoh website sederhana yang dibuat dengan HTML, CSS, dan JavaScript.</p>
+        <p>Website ini mendemonstrasikan struktur dasar halaman web dengan sedikit interaktivitas.</p>
+        
+        <button onclick="tampilkanPesan()">Klik Disini!</button>
+        
+        <div id="pesan"></div>
+    </div>
+
+    <script>
+        function tampilkanPesan() {
+            const pesan = document.getElementById('pesan');
+            pesan.innerHTML = '🎉 Terima kasih sudah mengklik tombol ini!';
+        }
+    </script>
+</body>
+</html>
